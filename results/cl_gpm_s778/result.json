@@ -1,0 +1,57 @@
+{
+  "model": "cl_gpm_s778",
+  "group": "CL",
+  "stage": "S-train",
+  "metric": "avg_acc_6tasks",
+  "value": 0.9694185853004456,
+  "baseline": 0.9010817209879557,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.9111
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-28 20:22:52",
+  "extra": {
+    "gpm_rank": [
+      7,
+      27,
+      186,
+      579,
+      110
+    ],
+    "til": [
+      0.9879310131072998,
+      0.966183602809906,
+      0.9825479984283447,
+      0.9074074029922485,
+      0.9822294116020203,
+      0.990212082862854
+    ],
+    "cil": [
+      0.8896551728248596,
+      0.8244766592979431,
+      0.7190226912498474,
+      0.7323232293128967,
+      0.5573505759239197,
+      0.559543251991272
+    ],
+    "forgetting": 0.0029059410095214843,
+    "ref_forgetting": 0.08055602312088013,
+    "prox": 0,
+    "scenario": "TIL",
+    "ref_sequential": 0.9010817209879557,
+    "epochs": 15,
+    "loss_curve": "mean over tasks, 100 positions",
+    "light_reimplementation": true,
+    "seed": 778,
+    "train_min": 0.6,
+    "peak_vram_gb": 0.72,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.5395613927481953,
+  "last10_loss": 0.0018000239846398501,
+  "steps": 100,
+  "gpu_h": 0.01,
+  "end": "2026-12-28 20:23:30"
+}
